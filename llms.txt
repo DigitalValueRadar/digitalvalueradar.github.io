@@ -1,0 +1,10 @@
+# DigitalValueRadar
+
+> Editorial website focused on paid survey apps and online rewards.
+
+- [Paid Survey Apps, Reviews & Guides | DigitalValueRadar](https://digitalvalueradar.github.io/): Discover paid survey apps to earn extra money online. Explore app reviews, compare rewards, cashout options and payment methods, and learn how paid surveys work. Includes introductory answers about legitimacy, rewards and payouts.
+- [How Paid Survey Apps Work | DigitalValueRadar](https://digitalvalueradar.github.io/survey-guide.html): A beginner guide to survey apps, rewards and payouts.
+- [About | DigitalValueRadar](https://digitalvalueradar.github.io/about.html): About DigitalValueRadar and its editorial focus.
+- [Editorial Policy | DigitalValueRadar](https://digitalvalueradar.github.io/editorial.html): Our planned review and comparison approach.
+- [Affiliate Disclosure | DigitalValueRadar](https://digitalvalueradar.github.io/disclosure.html): How referral relationships may work.
+- [Privacy | DigitalValueRadar](https://digitalvalueradar.github.io/privacy.html): Privacy information for this static website.
